@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sheru | Personal Website</title>
+<style>
+body {
+margin: 0;
+font-family: 'Courier New', monospace;
+background: radial-gradient(circle at top, #0f0f0f, #000000);
+color: #00ff9c;
+}
+header {
+padding: 60px 20px;
+text-align: center;
+border-bottom: 1px solid #00ff9c33;
+}
+header h1 {
+font-size: 46px;
+margin-bottom: 10px;
+text-shadow: 0 0 10px #00ff9c;
+}
+header p {
+font-size: 18px;
+opacity: 0.85;
+}
+section {
+max-width: 900px;
+margin: auto;
+padding: 30px 20px;
+}
+.card {
+background: rgba(0, 255, 156, 0.05);
+border: 1px solid #00ff9c33;
+border-radius: 10px;
+padding: 25px;
+margin-bottom: 25px;
+box-shadow: 0 0 15px #00ff9c22;
+}
+.card h2 {
+margin-top: 0;
+color: #00ff9c;
+text-shadow: 0 0 6px #00ff9c;
+}
+ul li {
+margin: 8px 0;
+}
+footer {
+text-align: center;
+padding: 20px;
+font-size: 14px;
+opacity: 0.6;
+border-top: 1px solid #00ff9c33;
+}
+button {
+padding: 12px 28px;
+border: 1px solid #00ff9c;
+border-radius: 30px;
+background: transparent;
+color: #00ff9c;
+font-weight: bold;
+cursor: pointer;
+box-shadow: 0 0 10px #00ff9c55;
+}
+button:hover {
+background: #00ff9c;
+color: #000;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1 id="typing"></h1>
+<p>Ethical Hacker | Web Developer | Multi-Skilled Learner</p>
+<button>Access Granted</button>
+</header>
+
+<script>
+const text = "Shaik Shahraan | Sheru";
+let index = 0;
+function typeEffect() {
+if (index < text.length) {
+document.getElementById("typing").innerHTML += text.charAt(index);
+index++;
+setTimeout(typeEffect, 120);
+}
+}
+window.onload = typeEffect;
+</script>
+
+<section>
+<div class="card">
+<h2>About Me</h2>
+<p>
+Hello! My name is Sheru. I am a student of Slate High School.
+My date of birth is <strong>29/09/2025</strong>.
+I am from <strong>Jannaram, District Mancheriyal, Telangana, India</strong>.
+</p>
+<p>
+I have interest in multiple disciplines such as coding, programming,
+gymnastics, calisthenics, cooking, and other creative activities.
+I enjoy learning new skills and improving myself every day.
+</p>
+</div>
+
+<div class="card">
+<h2>Skills & Interests</h2>
+<ul>
+<li>HTML (Beginner)</li>
+<li>C Language (Basics)</li>
+<li>Coding & Programming</li>
+<li>Gymnastics & Calisthenics</li>
+<li>Cooking</li>
+<li>Interest in Ethical Hacking</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Contact Me</h2>
+<p>
+📱 <strong>WhatsApp:</strong> <a href="https://wa.me/919676607197" target="_blank" style="color:#00ff9c;">Chat on WhatsApp</a><br>
+📧 <strong>Email:</strong> shahraan7654@gmail.com
+</p>
+
+<form action="mailto:shahraan7654@gmail.com" method="post" enctype="text/plain">
+<p>
+<label>Name:</label><br>
+<input type="text" name="Name" required style="width:100%; padding:8px; margin:5px 0;">
+</p>
+<p>
+<label>Email:</label><br>
+<input type="email" name="Email" required style="width:100%; padding:8px; margin:5px 0;">
+</p>
+<p>
+<label>Message:</label><br>
+<textarea name="Message" rows="4" required style="width:100%; padding:8px; margin:5px 0;"></textarea>
+</p>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2025 | Designed by Sheru
+</footer>
+
+</body>
+</html>
